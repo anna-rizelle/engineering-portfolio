@@ -55,6 +55,15 @@ export interface DesignDecision {
   rationale: string    // why, including the tradeoffs you considered
 }
 
+/** One entry in a project's progress timeline. */
+export interface ProjectUpdate {
+  date?: string          // shown as written, e.g. 'Oct 12, 2026'
+  title: string
+  description: string    // line breaks (\n) are kept
+  image?: ProjectImage   // optional picture
+  placeholder?: boolean  // true = example entry; shown in development only
+}
+
 export interface ProjectLink {
   label: string
   url: string
@@ -93,5 +102,6 @@ export interface Project {
   designDecisions?: DesignDecision[]
   lessons?: string[]
   nextSteps?: string[]
+  updates?: ProjectUpdate[]          // the timeline; add new updates at the END of the list
   links?: ProjectLink[]              // url starting with "/" links to a page on this site
 }

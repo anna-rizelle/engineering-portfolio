@@ -16,26 +16,11 @@ const focusAreas = [
 ]
 
 const technicalInterests = [
-  {
-    title: 'Flow behavior around aerodynamic surfaces',
-    text: 'How geometry, angle of attack, and Reynolds number shape pressure distribution, lift, and drag.',
-  },
-  {
-    title: 'Engineering design optimization',
-    text: 'Using analysis and iteration to trade off performance, mass, and manufacturability.',
-  },
-  {
-    title: 'Structural performance and material selection',
-    text: 'Load paths, factors of safety, and where composites make sense.',
-  },
-  {
-    title: 'Propulsion and thermodynamic analysis',
-    text: 'Estimating performance from first principles before trusting a simulation.',
-  },
-  {
-    title: 'Autonomous robotic systems',
-    text: 'How sensing, control, and software architecture come together in a vehicle that flies or moves itself.',
-  },
+  'Flow behavior around aerodynamic surfaces',
+  'Engineering design optimization',
+  'Structural performance and material selection',
+  'Propulsion and thermodynamic analysis',
+  'Autonomous robotic systems',
 ]
 
 export default function Home() {
@@ -48,21 +33,19 @@ export default function Home() {
       <section className="container-page grid items-center gap-12 py-16 sm:py-24 lg:grid-cols-2">
         <div>
           <p className="label-mono fade-up">
-            {site.school} / Mechanical Engineering / Class of {site.graduationYear}
+            Annalise Dantes / {site.school} / Mechanical Engineering / Class of {site.graduationYear}
           </p>
           <h1
             className="fade-up mt-5 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl"
             style={{ animationDelay: '80ms' }}
           >
-            Engineering the intersection of aerodynamics, simulation, and mechanical design.
+            Exploring engineering through hands-on projects, research, and design.
           </h1>
           <p
             className="fade-up mt-5 max-w-xl text-lg leading-relaxed text-muted"
             style={{ animationDelay: '160ms' }}
           >
-            I&rsquo;m a University of Florida mechanical engineering student exploring aerospace systems
-            through computational analysis, CAD, hands-on experimentation, and independent engineering
-            projects.
+            Featured projects showcasing my work in various engineering domains.
           </p>
           <div
             className="fade-up mt-8 flex flex-wrap items-center gap-3"
@@ -103,10 +86,7 @@ export default function Home() {
 
       {/* ---------- Featured projects ---------- */}
       <section className="container-page pt-20">
-        <SectionHeading label="01 / Projects" title="Featured projects">
-          Technical breakdowns covering theory, methodology, and validation. Each project shows its
-          current status.
-        </SectionHeading>
+        <SectionHeading title="Featured projects" />
         <div className="grid gap-6 sm:grid-cols-2">
           {featured.map((p) => (
             <ProjectCard key={p.id} project={p} />
@@ -120,54 +100,41 @@ export default function Home() {
       </section>
 
       {/* ---------- Technical interests ---------- */}
-      <section className="container-page pt-24">
-        <SectionHeading label="02 / Interests" title="Problems I want to explore">
-          Areas of interest that guide the projects I choose.
-        </SectionHeading>
+      <section className="container-page pt-20">
+        <SectionHeading title="Problems I want to explore" />
         <ol className="grid gap-px overflow-hidden rounded-sm border border-line bg-line md:grid-cols-2">
           {technicalInterests.map((item, i) => (
             <li
-              key={item.title}
-              className="bg-surface p-6 md:[&:last-child:nth-child(odd)]:col-span-2"
+              key={item}
+              className="flex items-baseline gap-4 bg-surface p-5 md:[&:last-child:nth-child(odd)]:col-span-2"
             >
               <span className="font-mono text-xs text-safety">{String(i + 1).padStart(2, '0')}</span>
-              <h3 className="mt-2 font-medium">{item.title}</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-muted">{item.text}</p>
+              <span className="font-medium">{item}</span>
             </li>
           ))}
         </ol>
       </section>
 
       {/* ---------- About preview ---------- */}
-      <section className="container-page pt-24">
-        <div className="grid gap-8 border border-line bg-surface p-8 md:grid-cols-[1fr_auto] md:items-center">
+      <section className="container-page pt-20">
+        <div className="grid gap-6 border border-line bg-surface p-8 md:grid-cols-[1fr_auto] md:items-center">
           <div className="max-w-2xl">
-            <p className="label-mono">03 / About</p>
-            <h2 className="mt-2 text-2xl font-semibold tracking-tight">Theory first, then build and check</h2>
-            <p className="mt-3 leading-relaxed text-muted">
-              I&rsquo;m a mechanical engineering student at the {site.school}, graduating in{' '}
-              {site.graduationYear}. I like understanding the physics behind a design, then using CAD,
-              computation, and simulation to test it. I build practical skills through projects
-              alongside my coursework.
+            <h2 className="text-2xl font-semibold tracking-tight">Theory first, then build and check</h2>
+            <p className="mt-3 text-muted">
+              Mechanical engineering student at the {site.school}, graduating in {site.graduationYear}.
             </p>
           </div>
           <Link to="/about" className="btn btn-secondary">
-            Read more about me
+            About me
           </Link>
         </div>
       </section>
 
       {/* ---------- Contact call to action ---------- */}
-      <section className="container-page pt-24">
+      <section className="container-page pt-20">
         <div className="border-t border-line pt-12 text-center">
-          <p className="label-mono">04 / Contact</p>
-          <h2 className="mx-auto mt-2 max-w-xl text-2xl font-semibold tracking-tight">
-            Let&rsquo;s talk about engineering
-          </h2>
-          <p className="mx-auto mt-3 max-w-xl text-muted">
-            I&rsquo;m interested in engineering internships, technical collaboration, and project
-            discussions.
-          </p>
+          <h2 className="text-2xl font-semibold tracking-tight">Let&rsquo;s talk about engineering</h2>
+          <p className="mx-auto mt-3 max-w-xl text-muted">Internships, collaboration, or project discussions.</p>
           <Link to="/contact" className="btn btn-primary mt-6">
             Get in touch <ArrowRight size={16} aria-hidden="true" />
           </Link>

@@ -12,6 +12,59 @@ import type { Project } from './types'
 
 export const projects: Project[] = [
   {
+    id: 'L1-sized-rocket-build',
+    slug: 'rocket-build',
+    title: 'L1 Sized G Motor Rocket',
+    shortDescription:
+      'Swamp Launch new member project to design, build, and launch an L1 sized rocket using a G-class motor.',
+    category: 'aerospace-rocketry',
+    status: 'in-progress',
+    teamType: 'team',
+    duration: 'Fall 2026 Semester',
+    tools: ['OpenRocket', 'SolidWorks', 'Raspberry Pi', 'Python'],
+    featured: true,
+    isExample: true,
+    updates: [
+  {
+    date: 'Oct 12, 2026',
+    title: 'OpenRocket design 1',
+    description: 'First iteration of design in ORK, where we aimed for 2 cal stability and minimal mass. Our design follows L1 size constraints and features a G-class motor and custom fins.',
+    image: {
+      src: 'images/l1-rocket-update-10-12.png',
+      alt: 'Design screenshot from OpenRocket including stability and mass data.',
+      caption: 'Design screenshot from OpenRocket including stability and mass data.',
+    },
+  },
+  {
+    date: 'Oct 22, 2026',
+    title: 'Part order',
+    description: 'We finalized part order for the rocket, staying under a $200 budget. In addition to parts planned in ORK design, our PO includes an ESP-32 with a camera module for telemetry and video capture, a motor mount, and balsa wood to cut custome fins.',
+  },
+  {
+    date: 'Nov 7, 2026',
+    title: 'Avionics soldered and programmed',
+    description: 'The avionics team completed the flight computer, and the camera module is fully functional. We plan to cut a hole for the camera mount to stick out of the body tube once the airframe parts are shipped and assembled.',
+    image: {
+      src: 'images/nmli-avionics-01.png',
+      alt: 'Avionics components assembled for the rocket.',
+      caption: 'Avionics components assembled for the rocket.',
+    },
+  },
+],
+  },
+  {
+    id: 'proj-analysis-tool',
+    slug: 'engineering-analysis-tool',
+    title: 'Engineering Analysis Tool',
+    shortDescription:
+      'Planned small software tool that automates part of an engineering workflow, such as a Reynolds number and flow-regime calculator.',
+    category: 'software-tools',
+    status: 'planned',
+    tools: [],
+    featured: true,
+    isExample: true,
+  },
+  {
     id: 'proj-airfoil-cfd',
     slug: 'airfoil-cfd-investigation',
     title: 'Aerodynamics & CFD Investigation',
@@ -129,28 +182,5 @@ export const projects: Project[] = [
     featured: true,
     isExample: true,
   },
-  {
-    id: 'proj-propulsion-structures',
-    slug: 'propulsion-structures-project',
-    title: 'Rocketry, Propulsion & Structures',
-    shortDescription:
-      'Planned project on propulsion calculations, structural design, or composite materials for an aerospace system.',
-    category: 'aerospace-rocketry',
-    status: 'planned',
-    tools: [],
-    featured: true,
-    isExample: true,
-  },
-  {
-    id: 'proj-analysis-tool',
-    slug: 'engineering-analysis-tool',
-    title: 'Engineering Analysis Tool',
-    shortDescription:
-      'Planned small software tool that automates part of an engineering workflow, such as a Reynolds number and flow-regime calculator.',
-    category: 'software-tools',
-    status: 'planned',
-    tools: [],
-    featured: true,
-    isExample: true,
-  },
+  
 ]

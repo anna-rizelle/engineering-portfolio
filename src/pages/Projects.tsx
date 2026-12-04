@@ -48,8 +48,7 @@ export default function Projects() {
       <p className="label-mono">Projects</p>
       <h1 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">Engineering projects</h1>
       <p className="mt-3 max-w-2xl text-muted">
-        Each project has a technical breakdown covering theory, methodology, and how the work was
-        checked. Status labels show what is planned, in progress, or completed.
+        Each project has a timeline of updates and progress, as well as a breakdown of challenges and results.
       </p>
 
       <div className="mt-10">

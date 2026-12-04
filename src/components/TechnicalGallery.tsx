@@ -127,7 +127,7 @@ export function TechnicalGallery({ images }: { images: ProjectImage[] }) {
 
   return (
     <>
-      <div className="grid gap-6 sm:grid-cols-2">
+      <div className={`grid gap-6 ${visible.length > 1 ? 'sm:grid-cols-2' : ''}`}>
         {visible.map((img, i) => {
           const missing = failed[img.src]
           // Never show a broken image on the public site
