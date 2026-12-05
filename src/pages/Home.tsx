@@ -72,7 +72,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---------- Engineering focus strip ---------- */}
+      {/*---------- Engineering focus strip ----------*/}
       <section aria-label="Engineering focus areas" className="border-y border-line bg-surface/60">
         <ul className="container-page grid grid-cols-2 gap-px py-0 md:grid-cols-4">
           {focusAreas.map(({ icon: Icon, label }) => (

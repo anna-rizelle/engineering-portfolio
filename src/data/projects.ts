@@ -1,20 +1,11 @@
 import type { Project } from './types'
 
-// ADD A NEW PROJECT: copy one of the entries below, paste it at the end of the
-// list, and change the fields. Leave out any optional field you have nothing for;
-// that section then disappears from the project page.
-//
-// IMPORTANT: these four are starter examples marked "planned". They contain no
-// results and claim no tools. Update status and tools only when they are true.
-//
-// Anything in [square brackets] is a placeholder: it shows as an orange tag in
-// `npm run dev` and is hidden from the public site.
 
 export const projects: Project[] = [
   {
     id: 'L1-sized-rocket-build',
     slug: 'rocket-build',
-    title: 'L1 Sized G Motor Rocket',
+    title: 'L1 Sized G-Class Motor Rocket',
     shortDescription:
       'Swamp Launch new member project to design, build, and launch an L1 sized rocket using a G-class motor.',
     category: 'aerospace-rocketry',
@@ -24,6 +15,8 @@ export const projects: Project[] = [
     tools: ['OpenRocket', 'SolidWorks', 'Raspberry Pi', 'Python'],
     featured: true,
     isExample: true,
+    thumbnail: 'images/l1-rocket-update-10-12.png',
+    thumbnailAlt: 'Thumbnail screenshot of OpenRocket design',
     updates: [
   {
     date: 'Oct 12, 2026',
@@ -52,6 +45,43 @@ export const projects: Project[] = [
   },
 ],
   },
+    {
+    id: 'proj-autonomous-drone',
+    slug: 'autonomous-drone',
+    title: 'Autonomous Drone Platform',
+    shortDescription:
+      'Building a quadcopter and planning to implement autonomous GPS waypoint navigation.',
+    category: 'autonomous',
+    status: 'in-progress',
+    teamType: 'individual',
+    tools: ['ArduPilot', 'SolidWorks'],
+    featured: true,
+    isExample: true,
+    thumbnail: 'images/esc-installation.jpg',
+    thumbnailAlt: 'Drone frame with motors and ESCs installed.',
+updates: [
+  {
+    date: 'Aug 21, 2026',
+    title: 'Drone frame assembled and motors installed',
+    description: 'Assembled the F450 drone frame kit and screwed in 1400kv brushless motors.',
+    image: {
+      src: 'images/drone-frame-and-motors.jpg',
+      alt: 'Drone frame and motors assembled.',
+      caption: 'Drone frame and motors assembled.',
+    },
+  },
+  {
+    date: 'Sep 3, 2026',
+    title: 'ESCs installed',
+    description: '40A speed controllers and SpeedyBee F405 Wing Mini flight controller shipped from AliExpress. One of the ESCs was missing so waiting for a replacement before tying them down and adding the power distribution board.',
+    image: {
+      src: 'images/esc-installation.jpg',
+      alt: 'ESCs installed.',
+      caption: 'ESCs installed.',
+    },
+  },
+],    
+  },
   {
     id: 'proj-analysis-tool',
     slug: 'engineering-analysis-tool',
@@ -67,21 +97,19 @@ export const projects: Project[] = [
   {
     id: 'proj-airfoil-cfd',
     slug: 'airfoil-cfd-investigation',
-    title: 'Aerodynamics & CFD Investigation',
+    title: 'Front Wing Airfoil CFD Simulation',
     shortDescription:
-      'Planned study of how airfoil geometry and angle of attack affect pressure distribution, lift, and drag, checked against analytical estimates or published data.',
+      'Gator Motorsports Aerodynamics Team new member project to design a front wing and run a CFD simulation to assess its performance. ',
     category: 'aero-cfd',
-    status: 'planned',
-    tools: [], // add only tools you have actually used, e.g. 'Python'
+    status: 'in-progress',
+    tools: ['SolidWorks', 'STAR-CCM+'],
+    teamType: 'individual',
     featured: true,
     isExample: true,
 
     objectives: [
       'Determine how changing airfoil geometry affects pressure distribution',
       'Examine how angle of attack influences lift and drag',
-      'Assess how mesh resolution and boundary conditions affect the solution',
-      'Compare results with analytical estimates or published experimental data',
-      '[Add measurable targets once they are known]',
     ],
     constraints: ['[Add constraints: geometry, computational resources, operating conditions]'],
 
@@ -169,18 +197,6 @@ export const projects: Project[] = [
     ],
 
     links: [{ label: 'GitHub repository', url: '[Link GitHub repository]' }],
-  },
-  {
-    id: 'proj-autonomous-drone',
-    slug: 'autonomous-drone',
-    title: 'Autonomous Drone Development',
-    shortDescription:
-      'Planned design and development of an autonomous drone system, covering hardware, flight control, and navigation software.',
-    category: 'autonomous',
-    status: 'planned',
-    tools: [],
-    featured: true,
-    isExample: true,
   },
   
 ]
