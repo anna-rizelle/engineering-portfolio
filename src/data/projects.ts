@@ -2,8 +2,7 @@ import type { Project } from './types'
 
 
 export const projects: Project[] = [
-  {
-    id: 'L1-sized-rocket-build',
+  { id: 'L1-sized-rocket-build',
     slug: 'rocket-build',
     title: 'L1 Sized G-Class Motor Rocket',
     shortDescription:
@@ -15,38 +14,61 @@ export const projects: Project[] = [
     tools: ['OpenRocket', 'SolidWorks', 'Raspberry Pi', 'Python'],
     featured: true,
     isExample: true,
-    thumbnail: 'images/l1-rocket-update-10-12.png',
-    thumbnailAlt: 'Thumbnail screenshot of OpenRocket design',
+    thumbnail: 'images/nmli/paintedL1.jpeg',
+    thumbnailAlt: 'painted L1 rocket',
     updates: [
-  {
-    date: 'Oct 12, 2026',
+  { date: 'Oct 12, 2026',
     title: 'OpenRocket design 1',
     description: 'First iteration of design in ORK, where we aimed for 2 cal stability and minimal mass. Our design follows L1 size constraints and features a G-class motor and custom fins.',
     image: {
-      src: 'images/l1-rocket-update-10-12.png',
+      src: 'images/nmli/l1-rocket-update-10-12.png',
       alt: 'Design screenshot from OpenRocket including stability and mass data.',
       caption: 'Design screenshot from OpenRocket including stability and mass data.',
     },
   },
-  {
-    date: 'Oct 22, 2026',
+  { date: 'Oct 22, 2026',
     title: 'Part order',
     description: 'We finalized part order for the rocket, staying under a $200 budget. In addition to parts planned in ORK design, our PO includes an ESP-32 with a camera module for telemetry and video capture, a motor mount, and balsa wood to cut custome fins.',
   },
-  {
-    date: 'Nov 7, 2026',
+  { date: 'Nov 7, 2026',
     title: 'Avionics soldered and programmed',
     description: 'The avionics team completed the flight computer, and the camera module is fully functional. We plan to cut a hole for the camera mount to stick out of the body tube once the airframe parts are shipped and assembled.',
     image: {
-      src: 'images/nmli-avionics-01.png',
+      src: 'images/nmli/nmli-avionics-01.png',
       alt: 'Avionics components assembled for the rocket.',
       caption: 'Avionics components assembled for the rocket.',
     },
   },
+  { date: 'Nov 20, 2026',
+    title: 'Fins cut and assembled',
+    description: 'We cut the fins from balso wood and used a stencil to map the fin location on the body tube, then cut slots with an X-Acto knife. We sanded the fins and then epoxied them along with the motor mount to the body tube.',
+    image: {
+      src: 'images/nmli/finsepoxied.jpeg',
+      alt: 'Fins cut and assembled for the rocket.',
+      caption: 'Fins cut and assembled for the rocket.',
+    },
+  },
+  { date: 'Dec 4, 2026',
+    title: 'Swapped out the nose cone',
+    description: 'After considering where we\' put the avbay to have the camera module stick out and also protect it from the ejection charges of the motor, we decided to put it in the nose cone. Our current one couldnt house it so we printed a new one that is longer and is made of two parts: the actual nose cone shape that screws onto an eyebolt plate with the avionics mount and hole for the camera module. The new nose cone is made of PLA and significant longer and heavier, covering the additional weight we needed to add to match our ORK design.',
+    image: {
+      src: 'images/nmli/3dprintednosecone.jpeg',
+      alt: 'New 3D-printed nose cone for the rocket.',
+      caption: 'New 3D-printed nose cone for the rocket.',
+    }, 
+  },
+  { date: 'Dec 11, 2026',
+    title: 'Sanded, primed, and spray painted rocket',
+    description: 'We sanded the rocket outside, particularly the epoxy on the fins, and sprayed it with two coats of primer. Then we sprayed red, white, and blue paint to resemble a rocket pop. Left it to dry outside overnight.',
+    image: {
+      src: 'images/nmli/paintedL1.jpeg',
+      alt: 'Painted rocket.',
+      caption: 'Sanded, primed, and spray painted rocket.',
+    }, 
+  },
 ],
   },
-    {
-    id: 'proj-autonomous-drone',
+  { id: 'proj-autonomous-drone',
     slug: 'autonomous-drone',
     title: 'Autonomous Drone Platform',
     shortDescription:
@@ -57,7 +79,7 @@ export const projects: Project[] = [
     tools: ['ArduPilot', 'SolidWorks'],
     featured: true,
     isExample: true,
-    thumbnail: 'images/esc-installation.jpg',
+    thumbnail: 'images/drone/esc-installation.jpg',
     thumbnailAlt: 'Drone frame with motors and ESCs installed.',
 updates: [
   {
@@ -65,7 +87,7 @@ updates: [
     title: 'Drone frame assembled and motors installed',
     description: 'Assembled the F450 drone frame kit and screwed in 1400kv brushless motors.',
     image: {
-      src: 'images/drone-frame-and-motors.jpg',
+      src: 'images/drone/drone-frame-and-motors.jpg',
       alt: 'Drone frame and motors assembled.',
       caption: 'Drone frame and motors assembled.',
     },
@@ -75,15 +97,14 @@ updates: [
     title: 'ESCs installed',
     description: '40A speed controllers and SpeedyBee F405 Wing Mini flight controller shipped from AliExpress. One of the ESCs was missing so waiting for a replacement before tying them down and adding the power distribution board.',
     image: {
-      src: 'images/esc-installation.jpg',
+      src: 'images/drone/esc-installation.jpg',
       alt: 'ESCs installed.',
       caption: 'ESCs installed.',
     },
   },
 ],    
   },
-  {
-    id: 'proj-analysis-tool',
+  { id: 'proj-analysis-tool',
     slug: 'engineering-analysis-tool',
     title: 'Engineering Analysis Tool',
     shortDescription:
@@ -94,8 +115,7 @@ updates: [
     featured: true,
     isExample: true,
   },
-  {
-    id: 'proj-airfoil-cfd',
+  { id: 'proj-airfoil-cfd',
     slug: 'airfoil-cfd-investigation',
     title: 'Front Wing Airfoil CFD Simulation',
     shortDescription:
