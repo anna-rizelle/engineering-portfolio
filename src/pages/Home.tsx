@@ -33,13 +33,14 @@ export default function Home() {
       <section className="container-page grid items-center gap-12 py-16 sm:py-24 lg:grid-cols-2">
         <div>
           <p className="label-mono fade-up">
-            Annalise Dantes / {site.school} / Mechanical Engineering / Class of {site.graduationYear}
+            {site.school} / Mechanical Engineering / Class of {site.graduationYear}
           </p>
           <h1
             className="fade-up mt-5 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl"
             style={{ animationDelay: '80ms' }}
           >
-            Exploring engineering through hands-on projects, research, and design.
+            Annalise Dantes
+            Engineering Portfolio
           </h1>
           <p
             className="fade-up mt-5 max-w-xl text-lg leading-relaxed text-muted"
@@ -119,9 +120,9 @@ export default function Home() {
       <section className="container-page pt-20">
         <div className="grid gap-6 border border-line bg-surface p-8 md:grid-cols-[1fr_auto] md:items-center">
           <div className="max-w-2xl">
-            <h2 className="text-2xl font-semibold tracking-tight">Theory first, then build and check</h2>
+            <h2 className="text-2xl font-semibold tracking-tight">Behind the projects</h2>
             <p className="mt-3 text-muted">
-              Mechanical engineering student at the {site.school}, graduating in {site.graduationYear}.
+              A little bit about my journey and what brings me to engineering.
             </p>
           </div>
           <Link to="/about" className="btn btn-secondary">

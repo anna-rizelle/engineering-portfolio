@@ -104,17 +104,6 @@ updates: [
   },
 ],    
   },
-  { id: 'proj-analysis-tool',
-    slug: 'engineering-analysis-tool',
-    title: 'Engineering Analysis Tool',
-    shortDescription:
-      'Planned small software tool that automates part of an engineering workflow, such as a Reynolds number and flow-regime calculator.',
-    category: 'software-tools',
-    status: 'planned',
-    tools: [],
-    featured: true,
-    isExample: true,
-  },
   { id: 'proj-airfoil-cfd',
     slug: 'airfoil-cfd-investigation',
     title: 'Front Wing Airfoil CFD Simulation',
@@ -125,6 +114,8 @@ updates: [
     tools: ['SolidWorks', 'STAR-CCM+'],
     teamType: 'individual',
     featured: true,
+    thumbnail: 'images/aero_newmember/pressure_frontwing.png',
+    thumbnailAlt: 'Pressure distribution on front wing airfoil',
     isExample: true,
 
     objectives: [
@@ -217,6 +208,17 @@ updates: [
     ],
 
     links: [{ label: 'GitHub repository', url: '[Link GitHub repository]' }],
+  },
+  { id: 'proj-analysis-tool',
+    slug: 'engineering-analysis-tool',
+    title: 'Engineering Analysis Tool',
+    shortDescription:
+      'Planned small software tool that automates part of an engineering workflow, such as a Reynolds number and flow-regime calculator.',
+    category: 'software-tools',
+    status: 'planned',
+    tools: [],
+    featured: true,
+    isExample: true,
   },
   
 ]
